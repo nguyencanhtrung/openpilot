@@ -14,7 +14,9 @@ getting started
 # start the route replay
 cd tools/replay
 ./replay '0c7f0c7f0c7f0c7f|2021-10-13--13-00-00' --dcam --ecam
-
+```
+```bash
 # start the UI in another terminal
-selfdrive/ui/ui
+source .venv/bin/activate
+selfdrive/ui/ui.py
 ```
